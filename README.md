@@ -2,8 +2,6 @@
 
 A single-script Unity component for adding UI animations (intro, loop and outro) to uGUI objects, directly from the Inspector. No code required.
 
-![Preview](docs/preview.gif)
-
 ## Features
 
 - **Intro / Loop / Outro** tabs. The outro is automatic (the intro played backwards) or fully custom.
@@ -24,14 +22,9 @@ A single-script Unity component for adding UI animations (intro, loop and outro)
 
 ## Installation
 
-**Option A: Unity package**
-1. Download `FX_ANIMATOR.unitypackage` from the [Releases](../../releases) page.
-2. In Unity: `Assets > Import Package > Custom Package...` and select the file.
-
-**Option B: Copy the script**
-1. Copy `Assets/FX_Animator/FxAnimator.cs` into your project's `Assets` folder.
-
-Keep the file name `FxAnimator.cs`.
+1. Download `FX_ANIMATOR.unitypackage` from the [Releases](https://github.com/ShaarafAmeen/Unity-FX-Animator/releases) page.
+2. Double-click the file, or in Unity use `Assets > Import Package > Custom Package...` and select it.
+3. Click **Import**. The script is added to `Assets/FX_Animator/`.
 
 ## Quick Start
 
@@ -81,7 +74,7 @@ Other methods: `Stop()`, `Show()`, `Hide()`, `CacheRest()`, and the property `Is
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Released under the [MIT License](https://github.com/ShaarafAmeen/Unity-FX-Animator/blob/main/LICENSE).
 
 ## Author
 
